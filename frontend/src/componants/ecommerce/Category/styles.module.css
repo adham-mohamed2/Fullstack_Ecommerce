@@ -1,0 +1,29 @@
+.categoryContainer{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:10px;
+}
+.categoryImg{
+    width:150px;
+    height:150px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+ .categoryImg img{
+    width:100%;
+    height:100%;
+ }
+.categoryTitle{
+    text-transform: capitalize;
+    font-size: 17px;
+}
+.linkCategories{
+    color:#000;
+    text-decoration: none;
+    /* transition: 0.5; */
+}
+.linkCategories:hover{
+    text-decoration: underline;
+}

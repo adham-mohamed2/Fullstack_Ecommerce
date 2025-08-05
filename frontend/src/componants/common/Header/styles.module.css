@@ -1,0 +1,12 @@
+
+ .headerContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+ }
+ .headerLogo{
+    font-weight: bold;
+    font-size: 30px;
+ }

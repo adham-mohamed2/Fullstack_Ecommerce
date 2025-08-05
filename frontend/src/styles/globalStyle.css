@@ -1,0 +1,24 @@
+.notFound{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.notFound .numbererror{
+    font-weight: bold;
+    font-size: 130px;
+}
+.notFound .errortitle{
+    text-transform: capitalize;
+    font-size: 50px;
+}
+.notFound .backlink{
+    color:#fff;
+    padding:8px 15px;
+    outline:none;
+    border:none;
+    background-color: #0dcaf0;
+    text-decoration: none;
+    border-radius: 10px;
+}
